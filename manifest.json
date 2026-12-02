@@ -1,0 +1,10 @@
+{
+  "name": "Trade Gate — $25K Direct Funded",
+  "short_name": "Trade Gate 25K",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "XAUUSD checklist, risk calculator, journal and 15% consistency tracker for a $25K direct funded account with 4% buffer.",
+  "icons": []
+}
